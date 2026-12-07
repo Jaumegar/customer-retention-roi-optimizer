@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Customer Retention & ROI Optimization | Data Science Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+            color: #1f2937;
+        }
+
+        h1,
+        h2 {
+            color: #111827;
+        }
+
+        .kpis {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 16px;
+            margin: 24px 0;
+        }
+
+        .card {
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 16px;
+            background: #f9fafb;
+        }
+
+        .metric {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #0f766e;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th,
+        td {
+            border: 1px solid #d1d5db;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background: #f3f4f6;
+        }
+
+        .links a {
+            display: inline-block;
+            margin-right: 14px;
+            margin-bottom: 10px;
+            padding: 8px 14px;
+            background: #111827;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .links a:hover {
+            background: #374151;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Customer Retention &amp; ROI Optimization Pipeline</h1>
+    <p>End-to-end churn prediction and budget-constrained retention decision pipeline built with Python, DuckDB,
+        scikit-learn, LightGBM, and Plotly.</p>
+
+    <div class="kpis">
+        <div class="card">
+            <div>Customers Targeted</div>
+            <div class="metric">333 / 3,000</div>
+        </div>
+        <div class="card">
+            <div>Campaign Spend</div>
+            <div class="metric">$4,995.00</div>
+        </div>
+        <div class="card">
+            <div>Expected Net Gain</div>
+            <div class="metric">$60,613.51</div>
+        </div>
+        <div class="card">
+            <div>Portfolio ROI</div>
+            <div class="metric">12.13x</div>
+        </div>
+    </div>
+
+    <h2>Model Validation (Test Set)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Model</th>
+                <th>ROC-AUC</th>
+                <th>Brier Score</th>
+                <th>Log Loss</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Logistic Regression (Calibrated)</strong></td>
+                <td><strong>0.7291</strong></td>
+                <td><strong>0.1350</strong></td>
+                <td><strong>0.4282</strong></td>
+            </tr>
+            <tr>
+                <td>LightGBM</td>
+                <td>0.6913</td>
+                <td>0.1452</td>
+                <td>0.4713</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>Interactive Charts &amp; Data Exports</h2>
+    <div class="links">
+        <a href="../reports/roi_by_segment.html">ROI by Segment Chart</a>
+        <a href="../reports/targeting_frontier.html">Targeting Frontier Chart</a>
+        <a href="../reports/segment_roi_summary.csv">Segment Summary (CSV)</a>
+        <a href="../reports/top_20_targets.csv">Top 20 Targets (CSV)</a>
+        <a href="https://github.com/Jaumegar/customer-retention-roi-optimizer">GitHub Repository</a>
+    </div>
+</body>
+
+</html>

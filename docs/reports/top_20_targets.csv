@@ -1,0 +1,21 @@
+customer_id,contract_type,tenure_segment,monthly_charges,annualized_value,support_tickets,churn_prob,expected_net_profit
+CUST_00007,One year,0-6m (High Risk Window),64.11,769.32,0,0.6294,130.26
+CUST_00009,Month-to-month,7-24m (Growing),96.85,1162.2,1,0.5647,181.89
+CUST_00028,Month-to-month,25m+ (Established),89.73,1076.76,2,0.5638,167.12
+CUST_00047,Month-to-month,25m+ (Established),118.1,1417.2,3,0.535,212.46
+CUST_00054,Month-to-month,25m+ (Established),89.2,1070.4,1,0.6016,178.19
+CUST_00056,One year,0-6m (High Risk Window),95.88,1150.56,2,0.4963,156.31
+CUST_00058,Month-to-month,7-24m (Growing),93.79,1125.48,0,0.4743,145.14
+CUST_00069,Month-to-month,0-6m (High Risk Window),77.61,931.32,1,0.7103,183.45
+CUST_00072,One year,7-24m (Growing),108.25,1299.0,3,0.7347,271.31
+CUST_00075,Month-to-month,25m+ (Established),105.62,1267.44,5,0.8142,294.58
+CUST_00083,Month-to-month,7-24m (Growing),105.74,1268.88,1,0.4948,173.35
+CUST_00102,Month-to-month,7-24m (Growing),112.69,1352.28,1,0.7023,269.91
+CUST_00127,Month-to-month,0-6m (High Risk Window),105.7,1268.4,2,0.4172,143.75
+CUST_00152,Month-to-month,7-24m (Growing),101.25,1215.0,1,0.6192,210.7
+CUST_00156,Month-to-month,25m+ (Established),107.66,1291.92,3,0.6016,218.17
+CUST_00157,Month-to-month,7-24m (Growing),108.8,1305.6,1,0.3859,136.15
+CUST_00169,Month-to-month,7-24m (Growing),108.12,1297.44,1,0.5334,192.62
+CUST_00184,Month-to-month,25m+ (Established),95.03,1140.36,2,0.4926,153.52
+CUST_00189,One year,7-24m (Growing),106.37,1276.44,2,0.6147,220.39
+CUST_00196,Month-to-month,0-6m (High Risk Window),88.52,1062.24,1,0.6583,194.78

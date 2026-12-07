@@ -1,0 +1,10 @@
+contract_type,tenure_segment,targeted_customers,avg_churn_prob,avg_annualized_value,total_expected_saved_value,total_expected_net_profit
+Month-to-month,7-24m (Growing),132,0.5915,1173.91,27450.05,25470.05
+Month-to-month,25m+ (Established),82,0.5376,1195.82,15667.48,14437.48
+Month-to-month,0-6m (High Risk Window),55,0.5937,1126.65,10816.04,9991.04
+One year,7-24m (Growing),18,0.5246,1264.23,3586.49,3316.49
+One year,0-6m (High Risk Window),16,0.6017,1014.08,2906.61,2666.61
+Two year,7-24m (Growing),12,0.4918,1228.31,2157.63,1977.63
+One year,25m+ (Established),11,0.4462,1314.69,1916.28,1751.28
+Two year,25m+ (Established),4,0.431,1299.24,656.88,596.88
+Two year,0-6m (High Risk Window),3,0.5519,909.48,451.05,406.05
